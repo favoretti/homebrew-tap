@@ -1,6 +1,6 @@
 cask "mlisb" do
-  version "0.1.18"
-  sha256 "858d56b0d30193387e7f3c81c4de3ecc34712a48dff40c58e11d123e983f2597"
+  version "0.1.19"
+  sha256 "706c313b78265d6e90965980229fc85e1368ff4af8d786b0022df36aeed3bbd5"
 
   url "https://github.com/favoretti/mlisb/releases/download/v#{version}/mlisb-#{version}.zip"
   name "mlisb"
